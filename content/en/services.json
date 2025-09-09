@@ -1,0 +1,62 @@
+{
+  "services": [
+    {
+      "id": "branding",
+      "title": "Brand Identity",
+      "description": "Creating distinctive visual identities that reflect your brand values and attract your target audience",
+      "icon": "brand",
+      "features": [
+        "Logo Design",
+        "Brand Guidelines",
+        "Corporate Identity",
+        "Brand Strategy"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Discovery & Research",
+          "description": "We understand your brand, goals, and target market"
+        },
+        {
+          "step": 2,
+          "title": "Design & Development",
+          "description": "We create a comprehensive visual identity that reflects your brand personality"
+        },
+        {
+          "step": 3,
+          "title": "Application & Implementation",
+          "description": "We apply the identity across all marketing and digital materials"
+        }
+      ]
+    },
+    {
+      "id": "digital-marketing",
+      "title": "Digital Marketing",
+      "description": "Effective digital marketing strategies to increase reach, sales, and engagement",
+      "icon": "marketing",
+      "features": [
+        "Social Media Management",
+        "Search Engine Optimization (SEO)",
+        "Content Marketing",
+        "Digital Advertising"
+      ],
+      "process": [
+        {
+          "step": 1,
+          "title": "Analysis & Planning",
+          "description": "We analyze the market and develop a comprehensive marketing strategy"
+        },
+        {
+          "step": 2,
+          "title": "Execution & Monitoring",
+          "description": "We execute marketing campaigns and continuously monitor performance"
+        },
+        {
+          "step": 3,
+          "title": "Optimization & Development",
+          "description": "We optimize performance based on results and data"
+        }
+      ]
+    }
+  ]
+}
